@@ -33,6 +33,7 @@ If an application wants to use this module as a library, it can launch the serve
 >>> agent.start()           # start the server
 >>> multitask.run()         # this is needed somewhere in the application to actually start the co-operative multitasking.
 ```
+# Event handling in traditional way
 If an application wants to specify a different application other than the default App, it can subclass it and supply the application by
 setting the server's apps property. The following example shows how to define "myapp" which invokes a 'connected()' method on client when
 the client connects to the server.
