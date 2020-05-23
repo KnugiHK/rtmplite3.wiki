@@ -1,37 +1,69 @@
 This fork provide you a handy way to add event handlers as well as more events than the original repo!
 
 # onConnect # 
-* Firing condition:
+### Firing condition ###
+When a client connect to the server
+### Argument Passed  ###
+* client: instance of the client connection
+* *args: **TODO**
 
 # onDisconnect # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onPublish # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onClose # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onPlay # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onStop # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onCommand # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onStatus # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onResult # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onPublishData # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onPlayData # 
-* Firing condition:
+### Firing condition ###
+
+### Argument Passed  ###
 
 # onUnpublish # 
+### Firing condition ###
+
+### Argument Passed  ###
+
 # onDelete # 
+### Firing condition ###
+
+### Argument Passed  ###
+
