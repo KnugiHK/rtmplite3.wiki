@@ -21,7 +21,7 @@ $ python rtmp.py -r some-other-directory/
 Note the terminal '/' in the directory name. Without this, it is just used as a prefix in FLV file names.
 
 # Testing #
-I recommend you use [FFmpeg](https://ffmpeg.org/)/[OBS](https://obsproject.com/) and [FFplay](https://ffmpeg.org/) as your testing and debugging tools.
+I recommend [FFmpeg](https://ffmpeg.org/)/[OBS](https://obsproject.com/) and [FFplay](https://ffmpeg.org/) be your testing and debugging tools.
 
 **More documentation needed here**
 
