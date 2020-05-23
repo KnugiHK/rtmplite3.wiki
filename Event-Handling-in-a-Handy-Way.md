@@ -1,4 +1,6 @@
 This fork provide you a handy way to add event handlers as well as more events than the original repo!
+# How to bind an event handler #
+**TODO**
 
 # onConnect # 
 ### Firing condition ###
