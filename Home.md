@@ -21,7 +21,9 @@ $ python rtmp.py -r some-other-directory/
 Note the terminal '/' in the directory name. Without this, it is just used as a prefix in FLV file names.
 
 # Testing #
-**Pending...**
+I recommend you use FFmpeg/OBS and FFplay as your testing and debugging tools.
+
+**More documentation needed here**
 
 # Use as a library #
 If an application wants to use this module as a library, it can launch the server as follows:
