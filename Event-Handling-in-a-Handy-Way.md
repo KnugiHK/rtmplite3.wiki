@@ -10,29 +10,33 @@ Event.add_handler("onConnect", onConnect_handler)
 agent = FlashServer() # Before you create an instance of the server
 ```
 **Please note that, do not use this way to add event handlers together with the traditional way!**
+
 # List of subscribable event #
 ## onConnect ## 
 ### Firing condition ###
 When a client connect to the server
+
 ### Argument Passed  ###
 * client: instance of the client connection
 * *args: **TODO**
 
 ## onDisconnect ## 
 ### Firing condition ###
+When a client disconnect from the server
 
 ### Argument Passed  ###
 * client: instance of the client connection
 
 ## onPublish ## 
 ### Firing condition ###
-
+When a client (feed) started to broadcasting stream feed
 ### Argument Passed  ###
 * client: instance of the client connection
 * stream: **TODO**
 
 ## onClose ## 
 ### Firing condition ###
+When a client (feed) stop broadcasting stream feed
 
 ### Argument Passed  ###
 * client: instance of the client connection
@@ -40,6 +44,7 @@ When a client connect to the server
 
 ## onPlay ## 
 ### Firing condition ###
+When a client (viewer) started to play the stream 
 
 ### Argument Passed  ###
 * client: instance of the client connection
@@ -47,6 +52,7 @@ When a client connect to the server
 
 ## onStop ## 
 ### Firing condition ###
+When a client (viewer) stop the play of a stream 
 
 ### Argument Passed  ###
 * client: instance of the client connection
@@ -54,6 +60,7 @@ When a client connect to the server
 
 ## onCommand ## 
 ### Firing condition ###
+When a server received a command packet from a client
 
 ### Argument Passed  ###
 * client: instance of the client connection
@@ -76,6 +83,7 @@ When a client connect to the server
 
 ## onPublishData ## 
 ### Firing condition ###
+When the server received a media data packet
 
 ### Argument Passed  ###
 * client: instance of the client connection
@@ -84,6 +92,7 @@ When a client connect to the server
 
 ## onPlayData ## 
 ### Firing condition ###
+When the server sent a media data packet
 
 ### Argument Passed  ###
 * client: instance of the client connection
@@ -92,6 +101,7 @@ When a client connect to the server
 
 ## onUnpublish ## 
 ### Firing condition ###
+When a stream is unpublish
 
 ### Argument Passed  ###
 * client: instance of the client connection
@@ -99,6 +109,7 @@ When a client connect to the server
 
 ## onDelete ## 
 ### Firing condition ###
+When a stream being deleted
 
 ### Argument Passed  ###
 * client: instance of the client connection
