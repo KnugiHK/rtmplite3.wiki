@@ -1,12 +1,12 @@
 **This fork provide you a handy way to add event handlers as well as more events than the original repo!**
 # How to bind an event handler #
-Simply define a handler function and call Event.add_handler() with the event name and the handler function before you create an instance of the server.
+Simply define a handler function and add a decorator above the function with the event name.
 Something like this:
 ```Python
+@Event.add("onConnect")
 def onConnect_handler(client, *args):
     print("App '{0}' is connected!".format(client.path))
 ---
-Event.add_handler("onConnect", onConnect_handler)
 agent = FlashServer() # Before you create an instance of the server
 ```
 **Please note that, do not use this way to add event handlers together with the traditional way!**
