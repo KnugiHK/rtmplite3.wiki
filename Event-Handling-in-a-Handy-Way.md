@@ -3,7 +3,7 @@
 Simply define a handler function and add a decorator above the function with the event name.
 Something like this:
 ```Python
-@Event.add("onConnect")
+@Event.add("onConnect") # event name inside the bracket
 def onConnect_handler(client, *args):
     print("App '{0}' is connected!".format(client.path))
 ---
